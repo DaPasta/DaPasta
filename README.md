@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hey
 
-<!--
-**DaPasta/DaPasta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Random person
 
-Here are some ideas to get you started:
+## 💻 Coding
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* I know a bit of C#
+* Still learning (BIG TIME)
+* Mostly make random projects and mods when I feel like it
+
+## 🎵 Music
+
+* I do some music production
+* Not amazing, but it’s fun
+
+## 🧠 Other Stuff
+
+* I start projects and sometimes finish them
+* Probably listening to music right now
+
+## 📌 Random
+
+I don’t take things seriously.
+
+---
+
+that’s about it
