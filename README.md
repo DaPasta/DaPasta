@@ -8,11 +8,6 @@ Random person
 * Still learning (BIG TIME)
 * Mostly make random projects and mods when I feel like it
 
-## 🎵 Music
-
-* I do some music production
-* Not amazing, but it’s fun
-
 ## 🧠 Other Stuff
 
 * I start projects and sometimes finish them
@@ -20,7 +15,7 @@ Random person
 
 ## 📌 Random
 
-I don’t take things seriously.
+zap zap zap zap zap bleh bleh bleh bleh blu blu
 
 ---
 
